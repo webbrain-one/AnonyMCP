@@ -1,3 +1,5 @@
+
+
 # AnonyMCP
 
 **Server MCP locale che pseudonimizza i documenti prima di esporli a LLM esterni.**
@@ -254,7 +256,7 @@ Claude Desktop.
    ```bash
    npm run inspector
    ```
-   Verifica che i quattro strumenti rispondano e che i documenti compaiano come Resources.
+   Verifica che gli strumenti rispondano e che i documenti compaiano come Resources.
 
 ## Collegare AnonyMCP a Claude Desktop
 
